@@ -1,0 +1,9 @@
+model,encoded_feature,coefficient,abs_coefficient,odds_ratio,original_variable
+job_context,JobRole_Sales Representative,2.0365263088922103,2.0365263088922103,7.663940743895139,JobRole
+job_context,JobRole_Laboratory Technician,1.4307814603670668,1.4307814603670668,4.181965955984704,JobRole
+job_context,JobRole_Human Resources,1.2333500490927283,1.2333500490927283,3.4327100425866104,JobRole
+job_context,JobRole_Research Director,-1.136454182552441,1.136454182552441,0.3209550545760505,JobRole
+job_context,JobRole_Sales Executive,1.0077149905470562,1.0077149905470562,2.7393344530468764,JobRole
+job_context,JobRole_Research Scientist,0.5996316261088577,0.5996316261088577,1.8214477030128506,JobRole
+job_context,JobRole_Manager,-0.34192698965415963,0.34192698965415963,0.7104000693705755,JobRole
+job_context,JobRole_Manufacturing Director,-0.2588774481510159,0.2588774481510159,0.7719176171784907,JobRole

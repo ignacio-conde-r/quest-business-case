@@ -1,0 +1,25 @@
+model,encoded_feature,coefficient,abs_coefficient,odds_ratio,original_variable
+operational_workplace_experience,OverTime_Yes,1.1967786222960455,1.1967786222960455,3.3094387805059386,OverTime
+operational_workplace_experience,JobSatisfaction,-0.32867862065612774,0.32867862065612774,0.7198743323156517,JobSatisfaction
+operational_workplace_experience,JobInvolvement,-0.3246493733013413,0.3246493733013413,0.7227807354413863,JobInvolvement
+operational_workplace_experience,EnvironmentSatisfaction,-0.3188227175309017,0.3188227175309017,0.7270044230216341,EnvironmentSatisfaction
+operational_workplace_experience,TrainingTimesLastYear,-0.1117793641330256,0.1117793641330256,0.8942415374929451,TrainingTimesLastYear
+tenure_lifecycle,YearsAtCompany,-0.5874331053314663,0.5874331053314663,0.5557520122667803,YearsAtCompany
+tenure_lifecycle,YearsSinceLastPromotion,0.41304054119454076,0.41304054119454076,1.5114062989087398,YearsSinceLastPromotion
+tenure_lifecycle,TotalWorkingYears,-0.4115049610612738,0.4115049610612738,0.6626522335279945,TotalWorkingYears
+compensation_career,JobLevel,-0.4938992093906185,0.4938992093906185,0.6102422866830806,JobLevel
+compensation_career,StockOptionLevel,-0.3925791971893405,0.3925791971893405,0.675312861354137,StockOptionLevel
+compensation_career,PercentSalaryHike,-0.0712934728653613,0.0712934728653613,0.9311885734449047,PercentSalaryHike
+demographics_controls,MaritalStatus_Single,0.8749246658289153,0.8749246658289153,2.3986945834922135,MaritalStatus
+demographics_controls,Age,-0.4569318055552392,0.4569318055552392,0.6332235209168142,Age
+demographics_controls,DistanceFromHome,0.2458100541169329,0.2458100541169329,1.2786566749024162,DistanceFromHome
+demographics_controls,MaritalStatus_Married,-0.004456779392168653,0.004456779392168653,0.9955531373114499,MaritalStatus
+career_mobility,TotalWorkingYears,-0.5664150216681909,0.5664150216681909,0.5675564735761239,TotalWorkingYears
+job_context,JobRole_Sales Representative,2.0365263088922103,2.0365263088922103,7.663940743895139,JobRole
+job_context,JobRole_Laboratory Technician,1.4307814603670668,1.4307814603670668,4.181965955984704,JobRole
+job_context,JobRole_Human Resources,1.2333500490927283,1.2333500490927283,3.4327100425866104,JobRole
+job_context,JobRole_Research Director,-1.136454182552441,1.136454182552441,0.3209550545760505,JobRole
+job_context,JobRole_Sales Executive,1.0077149905470562,1.0077149905470562,2.7393344530468764,JobRole
+job_context,JobRole_Research Scientist,0.5996316261088577,0.5996316261088577,1.8214477030128506,JobRole
+job_context,JobRole_Manager,-0.34192698965415963,0.34192698965415963,0.7104000693705755,JobRole
+job_context,JobRole_Manufacturing Director,-0.2588774481510159,0.2588774481510159,0.7719176171784907,JobRole

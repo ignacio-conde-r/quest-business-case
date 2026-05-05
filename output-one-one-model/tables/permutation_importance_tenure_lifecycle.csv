@@ -1,0 +1,4 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+tenure_lifecycle,YearsAtCompany,0.048173520882686366,0.022347688825514692,1
+tenure_lifecycle,TotalWorkingYears,0.04808583274588158,0.023457725571983102,2
+tenure_lifecycle,YearsSinceLastPromotion,0.016920886201581824,0.02020172176578529,3

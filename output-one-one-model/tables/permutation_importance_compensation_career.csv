@@ -1,0 +1,4 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+compensation_career,JobLevel,0.09941581757766092,0.017883305617891473,1
+compensation_career,StockOptionLevel,0.07462830388648391,0.016937668780406867,2
+compensation_career,PercentSalaryHike,0.008901746090624807,0.018700458431945375,3

@@ -1,0 +1,4 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+demographics_controls,MaritalStatus,0.08096705149607938,0.023992361474845802,1
+demographics_controls,Age,0.0706196542526517,0.02556909704868548,2
+demographics_controls,DistanceFromHome,0.03223761441882355,0.019306329215854328,3

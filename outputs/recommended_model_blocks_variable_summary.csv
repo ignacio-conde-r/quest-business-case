@@ -1,0 +1,22 @@
+group,variable,business_relevance,numeric_abs_corr_with_attrition,categorical_cramers_v_with_attrition,vif_or_max_dummy_vif,preliminary_decision,model_block
+operational_workplace_experience,OverTime,High,,0.24274868721401766,1.4070165184843928,Strong candidate,operational_only
+operational_workplace_experience,JobSatisfaction,High,0.10294819469836083,,6.203960057852324,Strong candidate,operational_only
+operational_workplace_experience,EnvironmentSatisfaction,High,0.09648641952769647,,6.478250658056676,Strong candidate,operational_only
+operational_workplace_experience,WorkLifeBalance,High,0.05195135724817521,,11.90617927145023,Review for multicollinearity,operational_only
+operational_workplace_experience,JobInvolvement,Medium,0.11949626331307867,,11.3272678219135,Review for multicollinearity,operational_only
+tenure_employee_lifecycle,YearsAtCompany,High,0.1904190982724079,,inf,Review for multicollinearity,tenure_only
+tenure_employee_lifecycle,YearsInCurrentRole,High,0.1806230299708929,,6.1234968468953745,Strong candidate,tenure_only
+tenure_employee_lifecycle,YearsWithCurrManager,Medium,0.17535508134266475,,6.11033441026459,Strong candidate,tenure_only
+tenure_employee_lifecycle,YearsSinceLastPromotion,High,0.053272641669882166,,2.5017706503027575,Strong candidate,tenure_only
+tenure_employee_lifecycle,TotalWorkingYears,Medium,0.1990020196452588,,inf,Review for multicollinearity,tenure_only
+compensation_rewards_career,PercentSalaryHike,High,0.023612035124358322,,38.07180570517523,Review for multicollinearity,compensation_career_only
+compensation_rewards_career,StockOptionLevel,High,0.1722957997617838,,1.8603421257258645,Strong candidate,compensation_career_only
+compensation_rewards_career,JobLevel,Medium,0.190370423968158,,4.326720060124869,Strong candidate,compensation_career_only
+compensation_rewards_career,PerformanceRating,Medium,0.0028887517110807955,,49.55665117315797,Review for multicollinearity,compensation_career_only
+demographics_controls,Age,Control,0.171214157037135,,9.848207128302121,Statistical signal / review business relevance,controls_only
+demographics_controls,DistanceFromHome,Medium,0.07924818605616858,,2.194429467301846,Strong candidate,controls_only
+demographics_controls,MaritalStatus,Control,,0.17338643559557856,2.748790419023574,Statistical signal / review business relevance,controls_only
+demographics_controls,Education,Control,0.030345907897881563,,8.207768202996098,Low priority,controls_only
+job_context,Department,Control,,0.07737459353444216,22.91731979060722,Review for multicollinearity,job_context_only
+job_context,JobRole,Control / segmentation,,0.2307014845350407,16.490633811381024,Review for multicollinearity,job_context_only
+job_context,BusinessTravel,Low for Quest NCS / High in IBM,,0.12287973746788898,7.647041895009614,Statistical signal / review business relevance,job_context_only

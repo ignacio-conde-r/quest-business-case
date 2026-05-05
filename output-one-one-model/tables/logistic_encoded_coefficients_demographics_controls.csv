@@ -1,0 +1,5 @@
+model,encoded_feature,coefficient,abs_coefficient,odds_ratio,original_variable
+demographics_controls,MaritalStatus_Single,0.8749246658289153,0.8749246658289153,2.3986945834922135,MaritalStatus
+demographics_controls,Age,-0.4569318055552392,0.4569318055552392,0.6332235209168142,Age
+demographics_controls,DistanceFromHome,0.2458100541169329,0.2458100541169329,1.2786566749024162,DistanceFromHome
+demographics_controls,MaritalStatus_Married,-0.004456779392168653,0.004456779392168653,0.9955531373114499,MaritalStatus

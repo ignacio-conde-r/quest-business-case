@@ -1,0 +1,4 @@
+model,encoded_feature,coefficient,abs_coefficient,odds_ratio,original_variable
+compensation_career,JobLevel,-0.4938992093906185,0.4938992093906185,0.6102422866830806,JobLevel
+compensation_career,StockOptionLevel,-0.3925791971893405,0.3925791971893405,0.675312861354137,StockOptionLevel
+compensation_career,PercentSalaryHike,-0.0712934728653613,0.0712934728653613,0.9311885734449047,PercentSalaryHike

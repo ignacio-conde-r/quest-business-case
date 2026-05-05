@@ -1,0 +1,17 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+operational_workplace_experience,OverTime,0.20996350136147188,0.02807380545875094,1
+operational_workplace_experience,JobInvolvement,0.10625148776431516,0.024094427046036353,2
+operational_workplace_experience,JobSatisfaction,0.10054566002847097,0.02367647220956417,3
+operational_workplace_experience,EnvironmentSatisfaction,0.07004971478441509,0.026564682230635267,4
+operational_workplace_experience,TrainingTimesLastYear,0.014732412961819008,0.009651245478449871,5
+tenure_lifecycle,YearsAtCompany,0.048173520882686366,0.022347688825514692,1
+tenure_lifecycle,TotalWorkingYears,0.04808583274588158,0.023457725571983102,2
+tenure_lifecycle,YearsSinceLastPromotion,0.016920886201581824,0.02020172176578529,3
+compensation_career,JobLevel,0.09941581757766092,0.017883305617891473,1
+compensation_career,StockOptionLevel,0.07462830388648391,0.016937668780406867,2
+compensation_career,PercentSalaryHike,0.008901746090624807,0.018700458431945375,3
+demographics_controls,MaritalStatus,0.08096705149607938,0.023992361474845802,1
+demographics_controls,Age,0.0706196542526517,0.02556909704868548,2
+demographics_controls,DistanceFromHome,0.03223761441882355,0.019306329215854328,3
+career_mobility,TotalWorkingYears,0.08206133400169878,0.01575233012900112,1
+job_context,JobRole,0.06435958007723894,0.01574405819735785,1

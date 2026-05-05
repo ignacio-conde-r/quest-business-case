@@ -1,0 +1,2 @@
+model,original_variable,max_abs_coefficient,mean_abs_coefficient,max_odds_ratio,min_odds_ratio,encoded_terms
+job_context,JobRole,2.0365263088922103,1.0056578819206918,7.663940743895139,0.3209550545760505,"JobRole_Human Resources, JobRole_Laboratory Technician, JobRole_Manager, JobRole_Manufacturing Director, JobRole_Research Director, JobRole_Research Scientist, JobRole_Sales Executive, JobRole_Sales Representative"

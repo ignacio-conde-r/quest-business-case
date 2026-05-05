@@ -1,0 +1,2 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+career_mobility,TotalWorkingYears,0.08206133400169878,0.01575233012900112,1

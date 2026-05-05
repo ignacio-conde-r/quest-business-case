@@ -1,0 +1,7 @@
+group,variables_in_group,top_numeric_variable,max_abs_numeric_corr_with_attrition,top_categorical_variable,max_cramers_v_with_attrition,max_vif,strong_pairwise_corr_count
+operational_workplace_experience,7,JobInvolvement,0.11949626331307867,OverTime,0.24274868721401766,11.90617927145023,1
+tenure_employee_lifecycle,8,TotalWorkingYears,0.1990020196452588,,,6.1234968468953745,4
+compensation_rewards_career,5,JobLevel,0.190370423968158,,,49.55665117315797,0
+demographics_controls,5,Age,0.171214157037135,MaritalStatus,0.17338643559557856,9.848207128302121,1
+career_history_mobility,2,TotalWorkingYears,0.1990020196452588,,,1.9364164974388973,0
+job_context,3,,,JobRole,0.2307014845350407,22.91731979060722,5

@@ -1,0 +1,4 @@
+model,encoded_feature,coefficient,abs_coefficient,odds_ratio,original_variable
+tenure_lifecycle,YearsAtCompany,-0.5874331053314663,0.5874331053314663,0.5557520122667803,YearsAtCompany
+tenure_lifecycle,YearsSinceLastPromotion,0.41304054119454076,0.41304054119454076,1.5114062989087398,YearsSinceLastPromotion
+tenure_lifecycle,TotalWorkingYears,-0.4115049610612738,0.4115049610612738,0.6626522335279945,TotalWorkingYears

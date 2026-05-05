@@ -1,0 +1,6 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+operational_workplace_experience,OverTime,0.20996350136147188,0.02807380545875094,1
+operational_workplace_experience,JobInvolvement,0.10625148776431516,0.024094427046036353,2
+operational_workplace_experience,JobSatisfaction,0.10054566002847097,0.02367647220956417,3
+operational_workplace_experience,EnvironmentSatisfaction,0.07004971478441509,0.026564682230635267,4
+operational_workplace_experience,TrainingTimesLastYear,0.014732412961819008,0.009651245478449871,5

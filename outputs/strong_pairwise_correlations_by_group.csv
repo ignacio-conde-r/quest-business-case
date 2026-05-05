@@ -1,0 +1,12 @@
+group,variable_1,variable_2,spearman_correlation,abs_correlation
+operational_workplace_experience,OverTime_No,OverTime_Yes,-1.0,1.0
+demographics_controls,Gender_Female,Gender_Male,-1.0,1.0
+tenure_employee_lifecycle,PriorYearsOfExperience,AverageTenure,0.9548194868937194,0.9548194868937194
+job_context,Department_Research & Development,Department_Sales,-0.9068182538582095,0.9068182538582095
+job_context,Department_Human Resources,JobRole_Human Resources,0.9049828109446679,0.9049828109446679
+tenure_employee_lifecycle,YearsAtCompany,YearsInCurrentRole,0.8539995332892505,0.8539995332892505
+tenure_employee_lifecycle,YearsAtCompany,YearsWithCurrManager,0.8428033421828458,0.8428033421828458
+job_context,Department_Sales,JobRole_Sales Executive,0.808869270845929,0.808869270845929
+job_context,BusinessTravel_Travel_Frequently,BusinessTravel_Travel_Rarely,-0.7530917316140997,0.7530917316140997
+job_context,Department_Research & Development,JobRole_Sales Executive,-0.7334974197880683,0.7334974197880683
+tenure_employee_lifecycle,YearsInCurrentRole,YearsWithCurrManager,0.7247542192761358,0.7247542192761358

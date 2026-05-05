@@ -1,0 +1,40 @@
+encoded_feature,mutual_information
+StockOptionLevel,0.02957690583414574
+OverTime_Yes,0.02953171738530136
+MaritalStatus_Single,0.025910537189987926
+TotalWorkingYears,0.024283637251887313
+YearsAtCompany,0.023518520164738765
+TrainingTimesLastYear,0.022576659194521342
+MaritalStatus_Married,0.02151420846730967
+YearsInCurrentRole,0.02118155048727388
+JobLevel,0.01878375932416332
+JobInvolvement,0.018017110904316125
+DistanceFromHome,0.015430275182467756
+BusinessTravel_Travel_Frequently,0.013325794499264187
+Age,0.011751897815538426
+AverageTenure,0.009640826835344063
+NumCompaniesWorked,0.00946501608221162
+Department_Research & Development,0.008481687788250314
+PerformanceRating,0.008266049758884897
+YearsWithCurrManager,0.007722724504530376
+Education,0.007453665802923615
+JobRole_Manufacturing Director,0.007058626643874577
+Department_Sales,0.006389863423682307
+JobRole_Research Director,0.004899798095363339
+JobRole_Sales Executive,0.003706184946246971
+JobRole_Research Scientist,0.0030911788949294916
+JobRole_Human Resources,0.002717034156443754
+YearsSinceLastPromotion,0.002418684661305681
+DailyRate,0.0018649863405517664
+EnvironmentSatisfaction,0.0013023748762883702
+BusinessTravel_Travel_Rarely,0.0005438281596257255
+Gender_Male,9.648568958953163e-05
+JobSatisfaction,0.0
+AgeStartedWorking,0.0
+PriorYearsOfExperience,0.0
+WorkLifeBalance,0.0
+RelationshipSatisfaction,0.0
+PercentSalaryHike,0.0
+JobRole_Laboratory Technician,0.0
+JobRole_Manager,0.0
+JobRole_Sales Representative,0.0

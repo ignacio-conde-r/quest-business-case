@@ -1,0 +1,2 @@
+model,original_variable,max_abs_coefficient,mean_abs_coefficient,max_odds_ratio,min_odds_ratio,encoded_terms
+career_mobility,TotalWorkingYears,0.5664150216681909,0.5664150216681909,0.5675564735761239,0.5675564735761239,TotalWorkingYears

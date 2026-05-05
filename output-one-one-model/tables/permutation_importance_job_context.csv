@@ -1,0 +1,2 @@
+model,variable,permutation_importance_mean,permutation_importance_std,importance_rank
+job_context,JobRole,0.06435958007723894,0.01574405819735785,1
